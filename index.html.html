@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <a href="Assigment 2.html">Go to assignment 2</a>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tables</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 8px 12px;
+            text-align: center;
+            min-width: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>My First Table</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>SCS101</td>
+                <td>SCS104</td>
+                <td>SCS105</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>SCS104</td>
+                <td></td>
+                <td>SCS105</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>SCS101</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>SCS101</td>
+                <td></td>
+                <td></td>
+                <td>SCS102</td>
+                <td>SCS102</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>My Second Table</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">SCS101</td>
+                <td>SCS104</td>
+                <td>SCS105</td>
+                <td rowspan="2"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>SCS104</td>
+                <td>SCS105</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>SCS101</td>
+                <td colspan="2"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>SCS101</td>
+                <td></td>
+                <td></td>
+                <td>SCS102</td>
+                <td>SCS102</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>My Third Table</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">SCS101</td>
+                <td>SCS104</td>
+                <td>SCS105</td>
+                <td rowspan="2">
+                    i. Eat<br>
+                    ii. Sleep
+                </td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>SCS104</td>
+                <td>SCS105</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>SCS101</td>
+                <td colspan="2"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>SCS101</td>
+                <td></td>
+                <td></td>
+                <td>SCS102</td>
+                <td>SCS102</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
